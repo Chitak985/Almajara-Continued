@@ -23,7 +23,7 @@ Download source code and not from releases. Code > Download ZIP. Extract the fol
 <strong><a href="https://github.com/Arekva/RoundedCorona/releases/latest">Coronas Model Fixer</a></strong> (pick 1.8+ version and extract dll into GameData) <br>
 
 <h2>Recommended Mods:</h2>
-<strong><a href="https://www.patreon.com/blackrack">Volumetrics</a></strong> (v5 breaks everything and is not recommended to use. v4 still has support however.) <br>
+<strong><a href="https://www.patreon.com/blackrack">Volumetrics</a></strong> (v5 breaks everything and is not recommended to use. v4 still has support however) <br>
 <strong>EVE Redux</strong> (versions pre-1.11.7.2 are not tested) <br>
 <strong>Scatterer</strong> (recommended v0.0878, older versions arent tested, versions below v0.0876 will not work at all) <br>
 <strong>Parallax Continued</strong> (Parallax Stock Scatter Textures as well) <br>
@@ -38,7 +38,6 @@ Download source code and not from releases. Code > Download ZIP. Extract the fol
 <strong>Outer Planets Mod (OPM)</strong> (the planet pack does not interfere with this one) <br>
 <strong><a href="https://github.com/Chitak985/chitaks-weird-planet-pack">Chitak's Weird Planet Pack</a></strong> (the planet pack does not interfere with this one) <br>
 <strong><a href="https://github.com/Chitak985/mass-ring-adder">Mass Ring Adder</a></strong> (the mod has support for this planet pack) <br>
-<strong><a href="https://github.com/Chitak985/the-five-giants">The Five Giants</a></strong> (the planet pack does not interfere with this one) <br>
 
 <h2>Unsupported Mods:</h2>
 <strong>Volumetric Clouds</strong> (pre-release 4 and release 5) <br>
