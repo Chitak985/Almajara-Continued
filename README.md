@@ -1,6 +1,6 @@
 # - Almajara-Continued: A Better Galactic Adventure -
 
-The continuation of the mod Almajara: A Galactic Adventure, this mod aims to improve your Almajara expierence! You do not need the original mod in order for this mod to function.
+The continuation of the mod Almajara: A Galactic Adventure, this mod is an improved Almajara expierence! You do not need the original mod in order for this mod to function.
 
 Almajara: A Galactic Adventure is a mod that adds many new unique star systems to KSP, with never before seen features/planets such as dynamic red giants, a huge space donut, or a planet with a lightning trail. Explore the galaxy like never before with Almajara: AGA, discovering new worlds, anomalies, and other mysterious things. <br>
 
@@ -29,15 +29,13 @@ Download source code and not from releases, Code > Download ZIP. Extract the fol
 <strong>Scatterer</strong> (recommended v0.0878, versions below v0.0876 will not work at all) <br>
 <strong>Parallax Continued</strong> (Also install Parallax Stock Scatter Textures if installing this mod) <br>
 <strong>Deferred</strong> <br>
-<strong>KopernicusExpansion</strong> <br>
 <strong><a href="https://github.com/Sigma88/Sigma-LoadingScreens/releases/tag/v0.5.0">Sigma Loading Screens</a></strong> <br>
 
 <h2>Compatible Planet Packs:</h2>
 <strong>Kcalbeloh</strong> <br>
 <strong>Sol</strong> (0.8 and 0.9 tested) <br>
-<strong>Kerbal Star Systems 2 (KSS2)</strong> (the planet pack does not interfere with this one) <br>
-<strong>Outer Planets Mod (OPM)</strong> (the planet pack does not interfere with this one) <br>
-<strong><a href="https://github.com/Chitak985/chitaks-weird-planet-pack">Chitak's Weird Planet Pack</a></strong> (the planet pack does not interfere with this one) <br>
+<strong>Kerbal Star Systems 2 (KSS2)</strong> <br>
+<strong>Outer Planets Mod (OPM)</strong> <br>
 <strong><a href="https://github.com/Chitak985/mass-ring-adder">Mass Ring Adder</a></strong> (the mod has support for this planet pack) <br>
 
 <h2>Unsupported Mods:</h2>
