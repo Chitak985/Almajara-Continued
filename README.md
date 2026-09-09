@@ -1,6 +1,8 @@
 # - Almajara-Continued: A Better Galactic Adventure -
 
-The continuation of the mod Almajara: A Galactic Adventure, this mod is an improved Almajara expierence! You do not need the original mod in order for this mod to function.
+The continuation of the mod Almajara: A Galactic Adventure, this mod is an expanded Almajara expierence! You do not need the original mod in order for this mod to function.
+
+It continues the mod and fixes various bugs, replaces placeholders, and adds a little bit of new content! Not quite ready for a full release yet but most bugs are fixed and the current source code is playable.
 
 Almajara: A Galactic Adventure is a mod that adds many new unique star systems to KSP, with never before seen features/planets such as dynamic red giants, a huge space donut, or a planet with a lightning trail. Explore the galaxy like never before with Almajara: AGA, discovering new worlds, anomalies, and other mysterious things. <br>
 
